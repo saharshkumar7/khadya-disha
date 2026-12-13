@@ -57,35 +57,18 @@
      "title": "Clean",
      "n": 80,
      "service_faults": 0,
-     "nothing_heard": 1,
-     "word_error_fair": 42.8,
-     "range_fair": [
-      35.3,
-      51.1
-     ],
-     "word_error_strict": 61.6,
-     "range_strict": [
-      54.8,
-      69.2
-     ],
-     "median_wait_ms": 1455
-    },
-    "noise_10db": {
-     "title": "Kitchen noise (10 dB)",
-     "n": 26,
-     "service_faults": 0,
      "nothing_heard": 0,
-     "word_error_fair": 46.9,
+     "word_error_fair": 41.0,
      "range_fair": [
-      34.9,
-      61.4
+      33.0,
+      49.4
      ],
-     "word_error_strict": 62.6,
+     "word_error_strict": 61.1,
      "range_strict": [
-      52.3,
-      74.5
+      54.5,
+      68.2
      ],
-     "median_wait_ms": 2833
+     "median_wait_ms": 1864
     }
    }
   },
@@ -98,17 +81,17 @@
      "n": 48,
      "service_faults": 0,
      "nothing_heard": 0,
-     "word_error_fair": 5.2,
+     "word_error_fair": 7.0,
      "range_fair": [
-      2.2,
-      8.7
+      3.7,
+      10.9
      ],
-     "word_error_strict": 25.5,
+     "word_error_strict": 26.3,
      "range_strict": [
-      18.7,
-      32.4
+      19.9,
+      32.8
      ],
-     "median_wait_ms": 557,
+     "median_wait_ms": 1844,
      "understood": 48,
      "understood_pct": 100.0,
      "range_95": [
@@ -123,130 +106,47 @@
      "title": "Kitchen noise (10 dB)",
      "n": 48,
      "service_faults": 0,
-     "nothing_heard": 3,
-     "word_error_fair": 21.1,
+     "nothing_heard": 0,
+     "word_error_fair": 12.6,
      "range_fair": [
-      12.7,
-      30.0
+      7.9,
+      17.9
      ],
-     "word_error_strict": 36.9,
+     "word_error_strict": 30.7,
      "range_strict": [
-      27.2,
-      47.0
+      23.6,
+      37.8
      ],
-     "median_wait_ms": 478,
-     "understood": 43,
-     "understood_pct": 89.6,
+     "median_wait_ms": 1854,
+     "understood": 44,
+     "understood_pct": 91.7,
      "range_95": [
-      77.8,
-      95.5
+      80.4,
+      96.7
      ],
-     "asked_again": 3,
+     "asked_again": 2,
      "wrong": 2,
      "failures": [
       {
        "voice": "Vandana",
-       "said": "Licence milne mein kitne din lagenge",
-       "heard": "(nothing)",
+       "said": "Two point two crore",
+       "heard": "2.2 cross",
        "outcome": "asked_again",
-       "got": "[]"
+       "got": "[('money', None)]"
       },
       {
        "voice": "Vandana",
-       "said": "Main namkeen manufacture karta hoon, apni unit hai",
-       "heard": "(nothing)",
-       "outcome": "asked_again",
-       "got": "[]"
-      },
-      {
-       "voice": "Vandana",
-       "said": "Hum online bechte hain, Instagram par",
-       "heard": "(nothing)",
-       "outcome": "asked_again",
-       "got": "[]"
-      },
-      {
-       "voice": "Vandana",
-       "said": "Sab documents hain, bas layout plan nahi hai",
-       "heard": "सब डाक्यूमेंट्स है",
+       "said": "Around ninety lakhs a year",
+       "heard": "around 90000",
        "outcome": "wrong",
-       "got": "[('layout_plan', 'have')]"
+       "got": "[('money', (81000, 99000))]"
       },
       {
        "voice": "Tanvi",
-       "said": "Sab documents hain, bas layout plan nahi hai",
-       "heard": "सब डाक्यूमेंट्स है",
+       "said": "Around ninety lakhs a year",
+       "heard": "around 90000",
        "outcome": "wrong",
-       "got": "[('layout_plan', 'have')]"
-      }
-     ]
-    },
-    "noise_5db": {
-     "title": "Loud kitchen noise (5 dB)",
-     "n": 48,
-     "service_faults": 0,
-     "nothing_heard": 4,
-     "word_error_fair": 26.7,
-     "range_fair": [
-      18.1,
-      36.1
-     ],
-     "word_error_strict": 44.9,
-     "range_strict": [
-      35.7,
-      54.2
-     ],
-     "median_wait_ms": 734,
-     "understood": 40,
-     "understood_pct": 83.3,
-     "range_95": [
-      70.4,
-      91.3
-     ],
-     "asked_again": 7,
-     "wrong": 1,
-     "failures": [
-      {
-       "voice": "Vandana",
-       "said": "फोटो और आधार है लेकिन रेंट एग्रीमेंट नहीं है",
-       "heard": "फोटो और आधार है लेकिन वेट एवरीथिंग है",
-       "outcome": "asked_again",
-       "got": "[('possession', None)]"
-      },
-      {
-       "voice": "Vandana",
-       "said": "Main namkeen manufacture karta hoon, apni unit hai",
-       "heard": "(nothing)",
-       "outcome": "asked_again",
-       "got": "[]"
-      },
-      {
-       "voice": "Vandana",
-       "said": "Sab documents hain, bas layout plan nahi hai",
-       "heard": "सब डॉक्यूमेंट है",
-       "outcome": "wrong",
-       "got": "[('layout_plan', 'have')]"
-      },
-      {
-       "voice": "Vandana",
-       "said": "Licence milne mein kitne din lagenge",
-       "heard": "(nothing)",
-       "outcome": "asked_again",
-       "got": "[]"
-      },
-      {
-       "voice": "Tanvi",
-       "said": "टर्नओवर कम दिखा दो",
-       "heard": "(nothing)",
-       "outcome": "asked_again",
-       "got": "[]"
-      },
-      {
-       "voice": "Tanvi",
-       "said": "Licence milne mein kitne din lagenge",
-       "heard": "(nothing)",
-       "outcome": "asked_again",
-       "got": "[]"
+       "got": "[('money', (81000, 99000))]"
       },
       {
        "voice": "Tanvi",
@@ -254,13 +154,75 @@
        "heard": "I run a small Bakery from here",
        "outcome": "asked_again",
        "got": "[('home_based', None)]"
+      }
+     ]
+    },
+    "noise_5db": {
+     "title": "Loud kitchen noise (5 dB)",
+     "n": 48,
+     "service_faults": 0,
+     "nothing_heard": 1,
+     "word_error_fair": 20.7,
+     "range_fair": [
+      14.9,
+      26.6
+     ],
+     "word_error_strict": 38.3,
+     "range_strict": [
+      30.3,
+      46.2
+     ],
+     "median_wait_ms": 1853,
+     "understood": 42,
+     "understood_pct": 87.5,
+     "range_95": [
+      75.3,
+      94.1
+     ],
+     "asked_again": 4,
+     "wrong": 2,
+     "failures": [
+      {
+       "voice": "Vandana",
+       "said": "फोटो और आधार है लेकिन रेंट एग्रीमेंट नहीं है",
+       "heard": "फोटो और आधार है लेकिन रंग एग्रीमेंट चाहिए",
+       "outcome": "asked_again",
+       "got": "[('possession', None)]"
       },
       {
        "voice": "Vandana",
-       "said": "महीने का साढ़े सात लाख",
-       "heard": "महीने का 7:30",
+       "said": "Sab documents hain, bas layout plan nahi hai",
+       "heard": "सब डाक्यूमेंट्स है बट लेआउट लैंग्वेज",
+       "outcome": "wrong",
+       "got": "[('layout_plan', 'have')]"
+      },
+      {
+       "voice": "Tanvi",
+       "said": "Around ninety lakhs a year",
+       "heard": "around 90000",
+       "outcome": "wrong",
+       "got": "[('money', (81000, 99000))]"
+      },
+      {
+       "voice": "Vandana",
+       "said": "I run a small bakery from home",
+       "heard": "I want to small baby from home",
        "outcome": "asked_again",
-       "got": "[('money', None)]"
+       "got": "[('act', []), ('prod', [])]"
+      },
+      {
+       "voice": "Vandana",
+       "said": "Two point two crore",
+       "heard": "(nothing)",
+       "outcome": "asked_again",
+       "got": "[]"
+      },
+      {
+       "voice": "Tanvi",
+       "said": "I run a small bakery from home",
+       "heard": "I want to small Bakery from here",
+       "outcome": "asked_again",
+       "got": "[('home_based', None)]"
       }
      ]
     }

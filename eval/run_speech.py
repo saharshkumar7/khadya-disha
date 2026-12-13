@@ -58,7 +58,14 @@ async def main():
                     with out.open("a", encoding="utf-8") as f:
                         f.write(json.dumps(row, ensure_ascii=False) + "\n")
 
-    await asyncio.gather(*(work() for _ in range(workers)))
+    async def steady():
+        for _ in range(5):                             # a browser that fails to start must not end the whole run
+            try:
+                return await work()
+            except (OSError, RuntimeError) as e:
+                print("browser restarted:", type(e).__name__, flush=True)
+
+    await asyncio.gather(*(steady() for _ in range(workers)))
     print("finished", flush=True)
 
 

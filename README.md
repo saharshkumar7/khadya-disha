@@ -75,28 +75,33 @@ Recorded voices were played into Chrome's own recogniser, the one the app uses. 
 
 | Recordings | Word errors, lenient (95% range) | Strict | Clips |
 |---|---|---|---|
-| Hindi, clean | 13.1% (10.7 to 16.0) | 16.8% | 80 |
-| Hindi, kitchen noise at 10 dB | 13.3% (10.6 to 16.4) | 16.4% | 41 |
-| Hindi-English mixed, clean | 42.8% (35.3 to 51.1) | 61.6% | 80 |
-| Hindi-English mixed, kitchen noise at 10 dB | 46.9% (34.9 to 61.4) | 62.6% | 26 |
+| Hindi, clean * | 13.1% (10.7 to 16.0) | 16.8% | 80 |
+| Hindi, kitchen noise at 10 dB * | 13.3% (10.6 to 16.4) | 16.4% | 41 |
+| Hindi-English mixed, clean | 41.0% (33.0 to 49.4) | 61.1% | 80 |
+
+\* Measured before the pause fix below. Not repeated.
 
 **Synthetic voices** speaking our 24 business sentences (2 female computer voices), scored on whether the app understood every fact
 
 | Condition | Understood (95% range) | Asked again | Wrong meaning |
 |---|---|---|---|
 | Clean | 48 / 48 (92.6 to 100.0%) | 0 | 0 |
-| Kitchen noise, 10 dB | 43 / 48 (77.8 to 95.5%) | 3 | 2 |
-| Loud kitchen noise, 5 dB | 40 / 48 (70.4 to 91.3%) | 7 | 1 |
+| Kitchen noise, 10 dB | 44 / 48 (80.4 to 96.7%) | 2 | 2 |
+| Loud kitchen noise, 5 dB | 42 / 48 (75.3 to 94.1%) | 4 | 2 |
 
-The clean synthetic score was 46 / 48 on the first run. The misses were one bug: Chrome writes "साढ़े सात लाख" as "7:30 लाख", like a clock time. It is fixed, so the 48 / 48 is not an untouched-data figure.
+**The pause fix.** Chrome's normal mode stops at the first pause and drops the rest. `static/listen.js` keeps listening until there is a real silence. On the same 77 mixed clips, the share of words that came through rose from 92% to 98%, and from 80% to 94% on clips under 5 seconds. Word errors fell only from 41.6% to 40.2%, which could be chance: Chrome still mishears many technical words. On the synthetic sentences, "understood" went from 48, 43 and 40 out of 48 to 48/48, 44/48 and 42/48 (clean, noise, loud noise). The cost is a slightly longer wait after you stop talking.
+
+The very first clean synthetic score was 46 / 48. Both misses were one bug: Chrome writes "साढ़े सात लाख" as "7:30 लाख", like a clock time. It was fixed using this set, so these are not untouched-data figures.
 
 What to know before quoting these:
 
 - **Synthetic voices are cleaner than people.** Always call them synthetic. Only the Hindi and mixed rows are real speakers.
-- **The mixed set is hard:** software tutorials full of computer terms. Most errors are whole phrases lost around pauses, not misheard English words. In a demo, speak each answer in one go.
-- **The remaining wrong meanings** are all "everything is ready, except the layout plan" with the ending lost. By voice, the app now repeats "all ready" back and waits for a yes.
+- **The mixed set is hard:** software tutorials full of computer terms, so it is not a forecast for food-business Hinglish.
+- **Wrong meanings** that remain are misheard amounts and a lost "except the layout plan". By voice, the app reads every amount back, and repeats "all ready" back, and waits for a yes.
 - The lenient measure treats 90 and नब्बे, or "turnover" and टर्नओवर, as the same word, and forgives near matches across scripts. The strict one compares exact spelling.
-- The noisy runs on real speakers were stopped early, so those rows have fewer clips.
+- The noisy Hindi run was stopped early, so that row has fewer clips.
+- Earlier runs are kept in `eval/speech/before_pause_fix` and `second_attempt`.
+- Files named `hinglish_heard.jsonl` contain openSLR 104 transcripts and are shared under CC BY-SA 4.0.
 - The kitchen noise is computer-made and mixed in digitally. Room echo and distance from the microphone were not tested.
 
 Repeat it: `tools/get_fleurs.py`, `tools/get_hinglish.py`, then `eval/run_speech.py <set>` and `eval/speech_report.py`. Sources: Google FLEURS (CC BY 4.0), openSLR 104 / MUCS 2021 (CC BY-SA 4.0), HeyGen voices. Audio is not kept in the project's git files. The same page can also score live speakers.
