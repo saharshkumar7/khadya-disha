@@ -1,0 +1,29 @@
+{
+ "label": "after_fix",
+ "at": "2026-12-13",
+ "utterances": {
+  "total": 62,
+  "correct": 62,
+  "failed": []
+ },
+ "journeys": {
+  "total": 32,
+  "correct": 32,
+  "confidently_wrong": 0,
+  "failed": [],
+  "questions_before_route_median": 2.0,
+  "baseline_turnover_only": 15,
+  "baseline_stale_rules": 12
+ },
+ "noisy_journeys": {
+  "total": 160,
+  "correct": 159,
+  "confidently_wrong": 0
+ },
+ "server_latency_ms": {
+  "median": 2.16,
+  "p95": 5.74,
+  "max": 16.63,
+  "turns": 122
+ }
+}

@@ -1,0 +1,270 @@
+{
+ "recogniser": "Google Chrome speech recognition, hi-IN (en-IN for English)",
+ "sets": {
+  "fleurs": {
+   "title": "Real speakers, Hindi",
+   "clips": 80,
+   "conditions": {
+    "clean": {
+     "title": "Clean",
+     "n": 80,
+     "service_faults": 0,
+     "nothing_heard": 0,
+     "word_error_fair": 13.1,
+     "range_fair": [
+      10.7,
+      16.0
+     ],
+     "word_error_strict": 16.8,
+     "range_strict": [
+      14.2,
+      19.8
+     ],
+     "median_wait_ms": 2989,
+     "by_gender": {
+      "female": 10.9,
+      "male": 14.8
+     }
+    },
+    "noise_10db": {
+     "title": "Kitchen noise (10 dB)",
+     "n": 41,
+     "service_faults": 0,
+     "nothing_heard": 0,
+     "word_error_fair": 13.3,
+     "range_fair": [
+      10.6,
+      16.4
+     ],
+     "word_error_strict": 16.4,
+     "range_strict": [
+      13.5,
+      19.6
+     ],
+     "median_wait_ms": 2091,
+     "by_gender": {
+      "female": 13.5,
+      "male": 13.2
+     }
+    }
+   }
+  },
+  "hinglish": {
+   "title": "Real speakers, Hindi-English mixed",
+   "clips": 80,
+   "conditions": {
+    "clean": {
+     "title": "Clean",
+     "n": 80,
+     "service_faults": 0,
+     "nothing_heard": 1,
+     "word_error_fair": 42.8,
+     "range_fair": [
+      35.3,
+      51.1
+     ],
+     "word_error_strict": 61.6,
+     "range_strict": [
+      54.8,
+      69.2
+     ],
+     "median_wait_ms": 1455
+    },
+    "noise_10db": {
+     "title": "Kitchen noise (10 dB)",
+     "n": 26,
+     "service_faults": 0,
+     "nothing_heard": 0,
+     "word_error_fair": 46.9,
+     "range_fair": [
+      34.9,
+      61.4
+     ],
+     "word_error_strict": 62.6,
+     "range_strict": [
+      52.3,
+      74.5
+     ],
+     "median_wait_ms": 2833
+    }
+   }
+  },
+  "domain": {
+   "title": "Synthetic voices, our 24 sentences",
+   "clips": 48,
+   "conditions": {
+    "clean": {
+     "title": "Clean",
+     "n": 48,
+     "service_faults": 0,
+     "nothing_heard": 0,
+     "word_error_fair": 5.2,
+     "range_fair": [
+      2.2,
+      8.7
+     ],
+     "word_error_strict": 25.5,
+     "range_strict": [
+      18.7,
+      32.4
+     ],
+     "median_wait_ms": 557,
+     "understood": 48,
+     "understood_pct": 100.0,
+     "range_95": [
+      92.6,
+      100.0
+     ],
+     "asked_again": 0,
+     "wrong": 0,
+     "failures": []
+    },
+    "noise_10db": {
+     "title": "Kitchen noise (10 dB)",
+     "n": 48,
+     "service_faults": 0,
+     "nothing_heard": 3,
+     "word_error_fair": 21.1,
+     "range_fair": [
+      12.7,
+      30.0
+     ],
+     "word_error_strict": 36.9,
+     "range_strict": [
+      27.2,
+      47.0
+     ],
+     "median_wait_ms": 478,
+     "understood": 43,
+     "understood_pct": 89.6,
+     "range_95": [
+      77.8,
+      95.5
+     ],
+     "asked_again": 3,
+     "wrong": 2,
+     "failures": [
+      {
+       "voice": "Vandana",
+       "said": "Licence milne mein kitne din lagenge",
+       "heard": "(nothing)",
+       "outcome": "asked_again",
+       "got": "[]"
+      },
+      {
+       "voice": "Vandana",
+       "said": "Main namkeen manufacture karta hoon, apni unit hai",
+       "heard": "(nothing)",
+       "outcome": "asked_again",
+       "got": "[]"
+      },
+      {
+       "voice": "Vandana",
+       "said": "Hum online bechte hain, Instagram par",
+       "heard": "(nothing)",
+       "outcome": "asked_again",
+       "got": "[]"
+      },
+      {
+       "voice": "Vandana",
+       "said": "Sab documents hain, bas layout plan nahi hai",
+       "heard": "सब डाक्यूमेंट्स है",
+       "outcome": "wrong",
+       "got": "[('layout_plan', 'have')]"
+      },
+      {
+       "voice": "Tanvi",
+       "said": "Sab documents hain, bas layout plan nahi hai",
+       "heard": "सब डाक्यूमेंट्स है",
+       "outcome": "wrong",
+       "got": "[('layout_plan', 'have')]"
+      }
+     ]
+    },
+    "noise_5db": {
+     "title": "Loud kitchen noise (5 dB)",
+     "n": 48,
+     "service_faults": 0,
+     "nothing_heard": 4,
+     "word_error_fair": 26.7,
+     "range_fair": [
+      18.1,
+      36.1
+     ],
+     "word_error_strict": 44.9,
+     "range_strict": [
+      35.7,
+      54.2
+     ],
+     "median_wait_ms": 734,
+     "understood": 40,
+     "understood_pct": 83.3,
+     "range_95": [
+      70.4,
+      91.3
+     ],
+     "asked_again": 7,
+     "wrong": 1,
+     "failures": [
+      {
+       "voice": "Vandana",
+       "said": "फोटो और आधार है लेकिन रेंट एग्रीमेंट नहीं है",
+       "heard": "फोटो और आधार है लेकिन वेट एवरीथिंग है",
+       "outcome": "asked_again",
+       "got": "[('possession', None)]"
+      },
+      {
+       "voice": "Vandana",
+       "said": "Main namkeen manufacture karta hoon, apni unit hai",
+       "heard": "(nothing)",
+       "outcome": "asked_again",
+       "got": "[]"
+      },
+      {
+       "voice": "Vandana",
+       "said": "Sab documents hain, bas layout plan nahi hai",
+       "heard": "सब डॉक्यूमेंट है",
+       "outcome": "wrong",
+       "got": "[('layout_plan', 'have')]"
+      },
+      {
+       "voice": "Vandana",
+       "said": "Licence milne mein kitne din lagenge",
+       "heard": "(nothing)",
+       "outcome": "asked_again",
+       "got": "[]"
+      },
+      {
+       "voice": "Tanvi",
+       "said": "टर्नओवर कम दिखा दो",
+       "heard": "(nothing)",
+       "outcome": "asked_again",
+       "got": "[]"
+      },
+      {
+       "voice": "Tanvi",
+       "said": "Licence milne mein kitne din lagenge",
+       "heard": "(nothing)",
+       "outcome": "asked_again",
+       "got": "[]"
+      },
+      {
+       "voice": "Tanvi",
+       "said": "I run a small bakery from home",
+       "heard": "I run a small Bakery from here",
+       "outcome": "asked_again",
+       "got": "[('home_based', None)]"
+      },
+      {
+       "voice": "Vandana",
+       "said": "महीने का साढ़े सात लाख",
+       "heard": "महीने का 7:30",
+       "outcome": "asked_again",
+       "got": "[('money', None)]"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "_comment": "Transcribed from the FoSCoS Kind of Business eligibility table, updated 01.04.2026. Bands are (above, up_to_and_including, level, annual fee in rupees). null = no limit.",
+ "patterns": {
+  "three_band": [[0, 15000000, "REGISTRATION", 100], [15000000, 500000000, "STATE_LICENCE", 5000], [500000000, null, "CENTRAL_LICENCE", 7500]],
+  "central_always": [[0, null, "CENTRAL_LICENCE", 7500]]
+ },
+ "kobs": {
+  "dairy": {"label": "Dairy units", "use": "three_band", "source": "KOB-dairy"},
+  "veg_oil": {"label": "Vegetable oil processing units", "use": "three_band", "source": "KOB-veg_oil"},
+  "slaughter": {"label": "Slaughtering unit", "use": "three_band", "source": "KOB-slaughter"},
+  "meat": {"label": "Meat processing units", "use": "three_band", "source": "KOB-meat"},
+  "fish": {"label": "Fish and fish products", "use": "three_band", "source": "KOB-fish"},
+  "general": {"label": "General manufacturing (includes repackers)", "use": "three_band", "source": "KOB-general"},
+  "milling": {"label": "General manufacturing: grains, cereals and pulses milling", "bands": [[0, null, "STATE_LICENCE", 5000]], "source": "KOB-milling"},
+  "proprietary": {"label": "Proprietary food", "use": "central_always", "source": "KOB-proprietary"},
+  "supplement": {"label": "Food or health supplements and nutraceuticals", "use": "central_always", "source": "KOB-supplement"},
+  "non_specified": {"label": "Non-specified food and food ingredients", "use": "central_always", "source": "KOB-non_specified"},
+  "ayurveda": {"label": "Ayurveda aahara", "use": "central_always", "source": "KOB-ayurveda"},
+  "radiation": {"label": "Radiation processing of food", "use": "central_always", "source": "KOB-radiation"},
+  "substances": {"label": "Substances added to food", "use": "three_band", "source": "KOB-substances"},
+  "exporter_mfr": {"label": "Exporter - Manufacturer", "use": "central_always", "source": "KOB-exporter_mfr"},
+  "storage": {"label": "Storage", "use": "three_band", "source": "KOB-storage"},
+  "transport": {"label": "Transportation", "use": "three_band", "source": "KOB-transport"},
+  "wholesale": {"label": "Wholesaler", "use": "three_band", "source": "KOB-wholesale"},
+  "distribute": {"label": "Distributor", "use": "three_band", "source": "KOB-distribute"},
+  "retail": {"label": "Retailer", "use": "three_band", "source": "KOB-retail"},
+  "importer": {"label": "Importer", "use": "central_always", "source": "KOB-importer"},
+  "ecommerce": {"label": "E-Commerce", "use": "central_always", "source": "KOB-ecommerce"},
+  "merchant_export": {"label": "Trader/Merchant - Exporter", "use": "central_always", "source": "KOB-merchant_export"},
+  "petty": {"label": "Petty retailer of snacks / tea shop", "bands": [[0, 15000000, "REGISTRATION", 100]], "source": "KOB-petty"},
+  "hawker": {"label": "Hawker (itinerant / mobile food vendor)", "bands": [[0, 15000000, "REGISTRATION", 0]], "source": "KOB-hawker"},
+  "restaurant": {"label": "Restaurant", "use": "three_band", "source": "KOB-restaurant"},
+  "canteen": {"label": "Club / canteen", "bands": [[0, 15000000, "REGISTRATION", 100], [15000000, null, "STATE_LICENCE", 5000]], "source": "KOB-canteen"},
+  "caterer": {"label": "Caterer", "bands": [[0, 500000000, "STATE_LICENCE", 5000], [500000000, null, "CENTRAL_LICENCE", 7500]], "source": "KOB-caterer"},
+  "food_vending": {"label": "Food vending establishment (dhaba, stall, home-based canteen, dabbawala)", "bands": [[0, 15000000, "REGISTRATION", 100], [15000000, null, "STATE_LICENCE", 5000]], "source": "KOB-food_vending"},
+  "central_govt_trade": {"label": "Food business at Central Government premises", "use": "central_always", "source": "KOB-central_govt"},
+  "central_govt_catering": {"label": "Food catering under Central Government agencies", "bands": [[0, 15000000, "CENTRAL_REGISTRATION", 100], [15000000, null, "CENTRAL_LICENCE", 2000]], "source": "KOB-central_govt"},
+  "airport": {"label": "Food business at airport / seaport", "use": "central_always", "source": "KOB-airport"},
+  "railway": {"label": "Food service at railway station premises", "bands": [[0, 15000000, "CENTRAL_REGISTRATION", 100], [15000000, null, "CENTRAL_LICENCE", 2000]], "source": "KOB-railway"},
+  "head_office": {"label": "Head Office / Registered Office", "use": "central_always", "source": "KOB-head_office"}
+ }
+}

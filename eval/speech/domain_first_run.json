@@ -1,0 +1,202 @@
+{
+ "note": "Score of the synthetic-voice set before any fix prompted by it.",
+ "domain": {
+  "title": "Synthetic voices, our 24 sentences",
+  "clips": 48,
+  "conditions": {
+   "clean": {
+    "title": "Clean",
+    "n": 48,
+    "service_faults": 0,
+    "nothing_heard": 0,
+    "word_error_fair": 5.2,
+    "range_fair": [
+     2.2,
+     8.7
+    ],
+    "word_error_strict": 25.5,
+    "range_strict": [
+     18.7,
+     32.4
+    ],
+    "median_wait_ms": 557,
+    "understood": 46,
+    "understood_pct": 95.8,
+    "range_95": [
+     86.0,
+     98.8
+    ],
+    "asked_again": 0,
+    "wrong": 2,
+    "failures": [
+     {
+      "voice": "Vandana",
+      "said": "महीने का साढ़े सात लाख",
+      "heard": "महीने का 7:30 लाख",
+      "outcome": "wrong",
+      "got": "[('money', (36000000, 36000000))]"
+     },
+     {
+      "voice": "Tanvi",
+      "said": "महीने का साढ़े सात लाख",
+      "heard": "महीने का 7:30 लाख",
+      "outcome": "wrong",
+      "got": "[('money', (36000000, 36000000))]"
+     }
+    ]
+   },
+   "noise_10db": {
+    "title": "Kitchen noise (10 dB)",
+    "n": 40,
+    "service_faults": 8,
+    "nothing_heard": 3,
+    "word_error_fair": 19.2,
+    "range_fair": [
+     9.9,
+     30.4
+    ],
+    "word_error_strict": 35.0,
+    "range_strict": [
+     24.4,
+     46.2
+    ],
+    "median_wait_ms": 509,
+    "understood": 35,
+    "understood_pct": 87.5,
+    "range_95": [
+     73.9,
+     94.5
+    ],
+    "asked_again": 3,
+    "wrong": 2,
+    "failures": [
+     {
+      "voice": "Vandana",
+      "said": "महीने का साढ़े सात लाख",
+      "heard": "महीने का 7:30 लाख",
+      "outcome": "wrong",
+      "got": "[('money', (36000000, 36000000))]"
+     },
+     {
+      "voice": "Vandana",
+      "said": "Licence milne mein kitne din lagenge",
+      "heard": "(nothing)",
+      "outcome": "asked_again",
+      "got": "[]"
+     },
+     {
+      "voice": "Tanvi",
+      "said": "महीने का साढ़े सात लाख",
+      "heard": "महीने का 7:30 लाख",
+      "outcome": "wrong",
+      "got": "[('money', (36000000, 36000000))]"
+     },
+     {
+      "voice": "Vandana",
+      "said": "Main namkeen manufacture karta hoon, apni unit hai",
+      "heard": "(nothing)",
+      "outcome": "asked_again",
+      "got": "[]"
+     },
+     {
+      "voice": "Vandana",
+      "said": "Hum online bechte hain, Instagram par",
+      "heard": "(nothing)",
+      "outcome": "asked_again",
+      "got": "[]"
+     }
+    ]
+   },
+   "noise_5db": {
+    "title": "Loud kitchen noise (5 dB)",
+    "n": 46,
+    "service_faults": 2,
+    "nothing_heard": 4,
+    "word_error_fair": 27.1,
+    "range_fair": [
+     18.1,
+     36.7
+    ],
+    "word_error_strict": 45.9,
+    "range_strict": [
+     36.2,
+     55.3
+    ],
+    "median_wait_ms": 756,
+    "understood": 37,
+    "understood_pct": 80.4,
+    "range_95": [
+     66.8,
+     89.3
+    ],
+    "asked_again": 8,
+    "wrong": 1,
+    "failures": [
+     {
+      "voice": "Vandana",
+      "said": "फोटो और आधार है लेकिन रेंट एग्रीमेंट नहीं है",
+      "heard": "फोटो और आधार है लेकिन वेट एवरीथिंग है",
+      "outcome": "asked_again",
+      "got": "[('possession', None)]"
+     },
+     {
+      "voice": "Vandana",
+      "said": "Main namkeen manufacture karta hoon, apni unit hai",
+      "heard": "(nothing)",
+      "outcome": "asked_again",
+      "got": "[]"
+     },
+     {
+      "voice": "Vandana",
+      "said": "Sab documents hain, bas layout plan nahi hai",
+      "heard": "सब डॉक्यूमेंट है",
+      "outcome": "asked_again",
+      "got": "[('layout_plan', None)]"
+     },
+     {
+      "voice": "Vandana",
+      "said": "Licence milne mein kitne din lagenge",
+      "heard": "(nothing)",
+      "outcome": "asked_again",
+      "got": "[]"
+     },
+     {
+      "voice": "Tanvi",
+      "said": "महीने का साढ़े सात लाख",
+      "heard": "महीने का 7:30 लाख",
+      "outcome": "wrong",
+      "got": "[('money', (36000000, 36000000))]"
+     },
+     {
+      "voice": "Tanvi",
+      "said": "टर्नओवर कम दिखा दो",
+      "heard": "(nothing)",
+      "outcome": "asked_again",
+      "got": "[]"
+     },
+     {
+      "voice": "Tanvi",
+      "said": "Licence milne mein kitne din lagenge",
+      "heard": "(nothing)",
+      "outcome": "asked_again",
+      "got": "[]"
+     },
+     {
+      "voice": "Tanvi",
+      "said": "I run a small bakery from home",
+      "heard": "I run a small Bakery from here",
+      "outcome": "asked_again",
+      "got": "[('home_based', None)]"
+     },
+     {
+      "voice": "Vandana",
+      "said": "महीने का साढ़े सात लाख",
+      "heard": "महीने का 7:30",
+      "outcome": "asked_again",
+      "got": "[('money', None)]"
+     }
+    ]
+   }
+  }
+ }
+}

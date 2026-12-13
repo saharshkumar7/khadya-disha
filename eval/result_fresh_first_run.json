@@ -1,0 +1,76 @@
+{
+ "label": "fresh_first_run",
+ "at": "2026-12-13",
+ "utterances": {
+  "total": 43,
+  "correct": 35,
+  "failed": [
+   {
+    "text": "hamare yahan laal mirch aur dhaniya powder banta hai",
+    "question": "activity",
+    "got": "[('prod', [])]"
+   },
+   {
+    "text": "gur banane ki unit lagani hai gaon mein",
+    "question": "activity",
+    "got": "[('prod', [])]"
+   },
+   {
+    "text": "mutton kabab frozen karke bechte hain",
+    "question": "activity",
+    "got": "[('prod', ['meat'])]"
+   },
+   {
+    "text": "factory se maal lekar dukanon tak pahunchate hain, distributor hain",
+    "question": "activity",
+    "got": "[('act', ['distribute', 'manufacture', 'retail'])]"
+   },
+   {
+    "text": "ek crore se thoda kam",
+    "question": "turnover",
+    "got": "[('money', (10000000, 10000000))]"
+   },
+   {
+    "text": "डेढ़ से दो करोड़ के बीच",
+    "question": "turnover",
+    "got": "[('money', (20000000, 20000000))]"
+   },
+   {
+    "text": "aadhaar ready hai, photo khichwani hai",
+    "question": "docs",
+    "got": "[('photo', 'have')]"
+   },
+   {
+    "text": "certificate dukaan mein lagana zaroori hai kya",
+    "question": "docs",
+    "got": "[('topic', None)]"
+   }
+  ]
+ },
+ "journeys": {
+  "total": 12,
+  "correct": 11,
+  "confidently_wrong": 0,
+  "failed": [
+   {
+    "id": "dal_mill_big",
+    "got": "('CONFIRM_FIRST', 'STATE_LICENCE', ['order_vs_table'])",
+    "expected": "('DETERMINED', 'STATE_LICENCE', [])"
+   }
+  ],
+  "questions_before_route_median": 2.0,
+  "baseline_turnover_only": 3,
+  "baseline_stale_rules": 3
+ },
+ "noisy_journeys": {
+  "total": 60,
+  "correct": 53,
+  "confidently_wrong": 0
+ },
+ "server_latency_ms": {
+  "median": 1.48,
+  "p95": 3.96,
+  "max": 5.82,
+  "turns": 43
+ }
+}

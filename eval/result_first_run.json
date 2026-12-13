@@ -1,0 +1,70 @@
+{
+ "label": "first_run",
+ "at": "2026-12-13",
+ "utterances": {
+  "total": 62,
+  "correct": 54,
+  "failed": [
+   {
+    "text": "sarson ka tel nikalne ki ghani lagayi hai",
+    "question": "activity",
+    "got": "[('act', [])]"
+   },
+   {
+    "text": "masalon ki packing ka kaam hai, bada bora lekar chhote packet banate hain",
+    "question": "activity",
+    "got": "[('prod', [])]"
+   },
+   {
+    "text": "videsh se chocolate mangwa kar yahan bechte hain",
+    "question": "activity",
+    "got": "[('act', [])]"
+   },
+   {
+    "text": "दूसरे से बनवाकर अपने ब्रांड में मसाला बेचते हैं",
+    "question": "activity",
+    "got": "[('act', [])]"
+   },
+   {
+    "text": "we run a home bakery and sell brownies and cakes",
+    "question": "activity",
+    "got": "[('act', []), ('home_based', None)]"
+   },
+   {
+    "text": "har mahine do ek lakh ka maal bik jaata hai",
+    "question": "turnover",
+    "got": "[('money', (1200000, 1200000))]"
+   },
+   {
+    "text": "rent agreement aur bijli bill hai, naksha abhi banwana hai",
+    "question": "docs",
+    "got": "[('layout_plan', 'have')]"
+   },
+   {
+    "text": "can I start selling before I get it",
+    "question": "docs",
+    "got": "[('topic', None)]"
+   }
+  ]
+ },
+ "journeys": {
+  "total": 32,
+  "correct": 32,
+  "confidently_wrong": 0,
+  "failed": [],
+  "questions_before_route_median": 2.0,
+  "baseline_turnover_only": 15,
+  "baseline_stale_rules": 12
+ },
+ "noisy_journeys": {
+  "total": 160,
+  "correct": 144,
+  "confidently_wrong": 5
+ },
+ "server_latency_ms": {
+  "median": 0.57,
+  "p95": 1.07,
+  "max": 1.65,
+  "turns": 120
+ }
+}

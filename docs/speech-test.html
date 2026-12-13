@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Speech test - Khadya Disha</title>
+<link rel="icon" href="static/icon.svg">
+<link rel="stylesheet" href="static/fonts/fonts.css">
+<link rel="stylesheet" href="static/style.css">
+<link rel="stylesheet" href="static/speech.css">
+</head>
+<body class="test">
+<header>
+  <a class="brand" href="./"><span lang="hi">खाद्य दिशा</span></a>
+  <a class="quiet" href="./">Back to the app</a>
+</header>
+<section class="recorded" id="recorded" hidden>
+  <h1>How well does it hear?</h1>
+  <p id="r-lead"></p>
+  <div id="r-sets"></div>
+  <p class="fine">Audio files were played into Chrome's own speech recogniser, the one the app uses. No microphone or room was involved, so a live demo can do better or worse. Bars show words heard correctly; the thin line is the 95% range. Sources: Google FLEURS (CC BY 4.0), openSLR 104 (CC BY-SA 4.0), HeyGen voices.</p>
+</section>
+<div class="cols">
+  <section class="block" id="setup">
+    <h2>Test with live speakers</h2>
+    <p>One person reads 24 short sentences aloud, about 4 minutes. Do one quiet round and one noisy round per person.</p>
+    <div class="fields">
+      <label>Speaker <select id="speaker"></select></label>
+      <label>Language spoken at home <select id="home"></select></label>
+      <label>Condition <select id="condition"></select></label>
+    </div>
+    <p id="noisehelp" hidden>Play the <a href="static/kitchen_noise.wav" download>kitchen noise file</a> on loop from a phone about an arm's length from the laptop. Don't play it from this laptop: the browser may cancel its own sound.</p>
+    <p><button type="button" class="quiet" id="room">Measure room noise (3 seconds, stay silent)</button> <output id="roomout"></output></p>
+    <p class="note">Tell each speaker: Chrome sends their voice to Google to turn it into text. This app saves the text and scores on this computer, never the audio. Use speaker numbers, not names.</p>
+    <p><button type="button" class="go" id="begin">Start round</button></p>
+    <p id="setuperr" role="alert"></p>
+  </section>
+
+  <section class="block" id="run" hidden>
+    <p id="progress"></p>
+    <p class="ask">Read this aloud, the way you normally talk</p>
+    <p class="say" id="prompt"></p>
+    <div class="row">
+      <button id="mic" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3Zm6-3a6 6 0 0 1-12 0M12 18v3"/></svg><span>Speak</span></button>
+      <button type="button" class="quiet" id="next" hidden>Next sentence</button>
+      <button type="button" class="quiet" id="misread" hidden>I read it wrong, try again</button>
+    </div>
+    <div id="heard" role="status"></div>
+    <p><button type="button" class="link" id="stop">End this round</button></p>
+  </section>
+
+  <section class="block" id="report"><h2>Results so far</h2><div id="out"></div></section>
+</div>
+<script src="static/local.js"></script>
+<script src="static/listen.js"></script>
+<script src="static/speech.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khadya Disha</title>
+<link rel="icon" href="/static/icon.svg">
+<link rel="stylesheet" href="/static/fonts/fonts.css">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body data-stage="start" data-pane="talk">
+<header>
+  <button class="brand" id="home"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 10h18l2 4v11q0 4-4 4H9q-4 0-4-4V14z" fill="#d7301f"/><path d="M6 10q10-9 20 0l1 3H5z" fill="#1f7a52"/><rect x="9" y="17" width="14" height="7" rx="1.5" fill="#fff"/></svg><span lang="hi">खाद्य दिशा</span></button>
+  <div class="seg" role="group" aria-label="Language"><button data-lang="hing">Hinglish</button><button data-lang="hi" lang="hi">हिन्दी</button><button data-lang="en">English</button></div>
+  <label class="pick"><span class="sr" id="demolabel"></span><select id="demo"></select></label>
+  <button id="restart"></button>
+</header>
+
+<main>
+  <section id="hero">
+    <div class="pitch"><h1 id="h-title"></h1><p id="h-sub"></p></div>
+    <div id="heroshelf" class="shelf"></div>
+  </section>
+
+  <section id="talk" aria-label="Conversation">
+    <ol id="steps"></ol>
+    <div id="log" role="log" aria-live="polite" tabindex="0"></div>
+    <div id="dock">
+      <div id="chips"></div>
+      <div class="row">
+        <button id="mic" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3Zm6-3a6 6 0 0 1-12 0M12 18v3"/></svg><i class="bars" aria-hidden="true"><b></b><b></b><b></b><b></b></i><span id="miclabel"></span></button>
+        <form id="typed"><input id="text" autocomplete="off" maxlength="1000"><button class="send"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg><span class="sr" id="sendlabel"></span></button></form>
+        <label class="attach" id="attachlabel"><input type="file" id="file" accept="image/*,application/pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4zM12 16.500a3.500 3.500 0 1 0 0-7 3.500 3.500 0 0 0 0 7Z"/></svg><span></span></label>
+      </div>
+      <p id="hint" role="status"></p>
+      <div class="opts"><label><input type="checkbox" id="speak" checked><span></span></label><label><input type="checkbox" id="hands"><span></span></label></div>
+    </div>
+  </section>
+
+  <section id="stories"><h2 id="st-title"></h2><div id="storylist"></div></section>
+
+  <section id="file-pane" aria-label="Case file"><div id="case"></div></section>
+</main>
+<nav class="panes"><button data-pane="talk"></button><button data-pane="file"></button></nav>
+<dialog id="source"><form method="dialog"><h2 id="s-title"></h2><p id="s-loc"></p><blockquote id="s-quote"></blockquote><table id="s-rows"></table><p><a id="s-link" target="_blank" rel="noreferrer noopener"></a></p><button id="s-close"></button></form></dialog>
+<script src="/static/strings.js"></script>
+<script src="/static/jars.js"></script>
+<script src="/static/listen.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,472 @@
+{
+ "retrieved_on": "2026-12-13",
+ "documents": {
+  "GAZ": {
+   "title": "Food Safety and Standards (Licensing and Registration of Food Businesses) Amendment Regulations, 2026",
+   "kind": "Gazette notification",
+   "date": "2026-03-10",
+   "file": "01_gazette_amendment_2026-03-10.pdf",
+   "url": "https://fssai.gov.in/docs/whatsnew/gazette/69b2a2c804123Notification%20dt%2010.03.2026.pdf",
+   "sha256": "198dd4d95b3dc9f405c7726dd4c9495535385a64bf473bb3aceb31360861a068"
+  },
+  "ORD": {
+   "title": "FSSAI Order: revised turnover threshold for food businesses",
+   "kind": "FSSAI order",
+   "date": "2026-03-13",
+   "file": "02_order_turnover_2026-03-13.pdf",
+   "url": "https://www.fssai.gov.in/upload/advisories/2026/03/69b4054bb6cd6Order%20dated%2013thMarch2026_Revised%20Turnover%20threshold.pdf",
+   "sha256": "5b28f6e8306dcfbfa957e709b6c8f51f44be485ebe9cf600c6b040f8b8280d90"
+  },
+  "FAQ": {
+   "title": "FSSAI FAQs on the 2026 Amendment Regulations",
+   "kind": "FSSAI FAQ",
+   "date": "2026-03-27",
+   "file": "03_faq_2026-03-27.pdf",
+   "url": "https://fssai.gov.in/upload/advisories/2026/03/69c6a23234827order_27032026.pdf",
+   "sha256": "fc54f79fc0f1baee36fbc39d11d8e376a84655441c25b88ba51f4d2633756f56"
+  },
+  "KOB": {
+   "title": "FoSCoS Kind of Business eligibility and fee table",
+   "kind": "FoSCoS annexure",
+   "date": "2026-04-01",
+   "file": "04_foscos_kob_eligibility_2026-04-01.pdf",
+   "url": "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf",
+   "sha256": "d066f7e7284a600abe3438ad9a5ac3a2098e799433446e113b6f9288e4668c85"
+  },
+  "DREG": {
+   "title": "FoSCoS: documents required for Registration Certificate",
+   "kind": "FoSCoS document list",
+   "date": "undated",
+   "file": "05_foscos_registration_documents.pdf",
+   "url": "https://foscos.fssai.gov.in/assets/docs/DocumentsrequiredforRegistrationCertificate.pdf",
+   "sha256": "a06d290eeceabd22249ab717a4443803b50adddef39058d24f07a77b5e85e789"
+  },
+  "DLIC": {
+   "title": "FSSAI Order: Kind-of-Business-wise documents for licence",
+   "kind": "FSSAI order (scan)",
+   "date": "2021-03-19",
+   "file": "06_order_licence_documents_2021-03-19.pdf",
+   "url": "https://foscos.fssai.gov.in/assets/docs/DocumentListMarch.pdf",
+   "scanned": true,
+   "sha256": "0f5aebccb88f288bbb30f25a48563a49a23c2c9a1eb991e4602bbf1ef163f489"
+  },
+  "REG": {
+   "title": "Food Safety and Standards (Licensing and Registration of Food Businesses) Regulations, 2011 (compendium Version II, 09.11.2017)",
+   "kind": "Regulations",
+   "date": "2017-11-09",
+   "file": "07_regulations_2011_compendium_v2.pdf",
+   "url": "https://www.fssai.gov.in/upload/uploadfiles/files/Compendium_Licensing_Regulations.pdf",
+   "note": "Older consolidated text. Where the 2026 amendment changed a clause, this pack cites the 2026 text instead.",
+   "sha256": "04d248a307fa1648dab5365f747689e4def922f354f0d8364fd1a6d9eba5d348"
+  },
+  "WEB": {
+   "title": "FoSCoS portal contact details",
+   "kind": "FoSCoS website",
+   "date": "2026-12-13",
+   "file": null,
+   "url": "https://foscos.fssai.gov.in/"
+  }
+ },
+ "clauses": {
+  "GAZ-2.1.1(4)": {
+   "doc": "GAZ",
+   "locator": "Reg. 2.1.1(4), new proviso",
+   "quote": "the Food Authority may grant registration certificate instantly on submission of requisite documents"
+  },
+  "GAZ-2.1.1(7)": {
+   "doc": "GAZ",
+   "locator": "Reg. 2.1.1(7)",
+   "quote": "Street food vendors, hawkers, food trucks, carts and any such other food businesses registered under the Street Vendors (Protection of Livelihood and Regulation of Street Vending) Act, 2014 (7 of 2014) shall be deemed registered under the Food Safety and Standards Act,2006 (34 of 2006)"
+  },
+  "GAZ-2.1.7(1)": {
+   "doc": "GAZ",
+   "locator": "Reg. 2.1.7(1)",
+   "quote": "A license and registration certificate granted under these regulations shall be valid and subsisting, unless otherwise suspended, cancelled or surrendered."
+  },
+  "GAZ-2.1.7(2)": {
+   "doc": "GAZ",
+   "locator": "Reg. 2.1.7(2)",
+   "quote": "fails to pay the annual license fee or registration fee as specified by the Food Authority or fails to submit the return on or before the due date, wherever applicable, the license or registration shall be deemed suspended."
+  },
+  "GAZ-2.1.7(3)": {
+   "doc": "GAZ",
+   "locator": "Reg. 2.1.7(3)",
+   "quote": "In the event of closure of business, the food business operator shall, within thirty days from the date of such closure, inform the concerned Licensing Authority or Registering Authority"
+  },
+  "GAZ-2.1.17": {
+   "doc": "GAZ",
+   "locator": "Reg. 2.1.17(2)",
+   "quote": "Frequency and nature of inspections shall be determined through a dynamic risk-based mechanism"
+  },
+  "ORD-3": {
+   "doc": "ORD",
+   "locator": "Para 3",
+   "quote": "Turnover above Rs. 1.5 crore and up to Rs. 50 crore"
+  },
+  "ORD-4": {
+   "doc": "ORD",
+   "locator": "Para 4",
+   "quote": "This supersedes all other earlier orders and regulations with respect to turnover thresholds or criteria"
+  },
+  "FAQ-2": {
+   "doc": "FAQ",
+   "locator": "Q2",
+   "quote": "FSSAI has replaced the existing turnover thresholds for categorization of food businesses as follows"
+  },
+  "FAQ-4": {
+   "doc": "FAQ",
+   "locator": "Q4",
+   "quote": "FBOs are not required to renew their Licenses/ Registrations."
+  },
+  "FAQ-5": {
+   "doc": "FAQ",
+   "locator": "Q5",
+   "quote": "FBOs have the option to select fee for any number of years at once."
+  },
+  "FAQ-6": {
+   "doc": "FAQ",
+   "locator": "Q6",
+   "quote": "the fee paid against the state license will be adjusted against the annual fee for registration."
+  },
+  "FAQ-11": {
+   "doc": "FAQ",
+   "locator": "Q11",
+   "quote": "Migration will be automatically done by the system at the backend based on self-declarations by FBOs"
+  },
+  "KOB-dairy": {
+   "doc": "KOB",
+   "locator": "Page 1, Dairy units",
+   "quote": "Dairy processing means handling, processing, manufacturing, packing, storing, distribution & transportation of milk"
+  },
+  "KOB-veg_oil": {
+   "doc": "KOB",
+   "locator": "Page 1, Vegetable Oil Processing Units",
+   "quote": "Vegetable Oil Processing Units"
+  },
+  "KOB-slaughter": {
+   "doc": "KOB",
+   "locator": "Pages 1-2, Slaughtering unit",
+   "quote": "Slaughtering unit"
+  },
+  "KOB-meat": {
+   "doc": "KOB",
+   "locator": "Page 2, Meat Processing units",
+   "quote": "Meat Processing units"
+  },
+  "KOB-fish": {
+   "doc": "KOB",
+   "locator": "Page 2, Fish and Fish Products",
+   "quote": "Fish and Fish Products"
+  },
+  "KOB-general": {
+   "doc": "KOB",
+   "locator": "Pages 2-3, General manufacturing",
+   "quote": "Categories covered under General manufacturing"
+  },
+  "KOB-milling": {
+   "doc": "KOB",
+   "locator": "Page 2, General manufacturing: milling units",
+   "quote": "All Grains, Cereals, Pulses Milling units without any limit on turnover threshold",
+   "table_cell": true
+  },
+  "KOB-proprietary": {
+   "doc": "KOB",
+   "locator": "Page 3, Proprietary Food",
+   "quote": "Proprietary Food [As per sub-Regulation 2.12 of Food Safety and Standards (Food Products Standards and Food Additives) Amendment Regulations]",
+   "table_cell": true
+  },
+  "KOB-supplement": {
+   "doc": "KOB",
+   "locator": "Page 3, Supplements and Nutraceuticals",
+   "quote": "Food or Health Supplements and Nutraceuticals etc."
+  },
+  "KOB-non_specified": {
+   "doc": "KOB",
+   "locator": "Page 3, Non-specified food",
+   "quote": "They needed to apply for product approval under Food Safety and Standards (Approval of non-specified food and food ingredients) Regulations at FSSAI-HQ separately before applying for license."
+  },
+  "KOB-ayurveda": {
+   "doc": "KOB",
+   "locator": "Pages 3-4, Ayurveda aahara",
+   "quote": "a food prepared in accordance with the recipes or ingredients or processes as per method described in the authoritative books of Ayurveda"
+  },
+  "KOB-radiation": {
+   "doc": "KOB",
+   "locator": "Page 4, Radiation processing of food",
+   "quote": "Radiation processing of food"
+  },
+  "KOB-substances": {
+   "doc": "KOB",
+   "locator": "Page 4, Substances added to Food",
+   "quote": "Substances added to Food"
+  },
+  "KOB-exporter_mfr": {
+   "doc": "KOB",
+   "locator": "Page 4, Exporter - Manufacturer",
+   "quote": "Manufacturer of food products which do not comply with the FSS Act, Rules and Regulations made thereunder but comply with the Act/Rule/Regulations of Importing Country"
+  },
+  "KOB-storage": {
+   "doc": "KOB",
+   "locator": "Pages 4-5, Storage",
+   "quote": "Storage (except Controlled Atmosphere + Cold)"
+  },
+  "KOB-transport": {
+   "doc": "KOB",
+   "locator": "Page 5, Transportation",
+   "quote": "Transportation is an activity of transporting food products"
+  },
+  "KOB-wholesale": {
+   "doc": "KOB",
+   "locator": "Page 5, Wholesaler",
+   "quote": "Wholesale is an activity in the distribution channel where food"
+  },
+  "KOB-distribute": {
+   "doc": "KOB",
+   "locator": "Page 5, Distributor",
+   "quote": "Distribution is an activity in the distribution channel where food"
+  },
+  "KOB-retail": {
+   "doc": "KOB",
+   "locator": "Page 6, Retailer",
+   "quote": "Retail is an activity where food products is procured from a"
+  },
+  "KOB-importer": {
+   "doc": "KOB",
+   "locator": "Page 6, Importer",
+   "quote": "brought into a domestic market in the course of trade"
+  },
+  "KOB-ecommerce": {
+   "doc": "KOB",
+   "locator": "Page 6, E-Commerce",
+   "quote": "refers to the buying and selling of goods or services using the internet"
+  },
+  "KOB-merchant_export": {
+   "doc": "KOB",
+   "locator": "Page 6, Trader/Merchant - Exporter",
+   "quote": "Trader/Merchant - Exporter"
+  },
+  "KOB-petty": {
+   "doc": "KOB",
+   "locator": "Page 6, Petty Retailer of snacks/tea shops",
+   "quote": "Petty Retailer of snacks/tea shops"
+  },
+  "KOB-hawker": {
+   "doc": "KOB",
+   "locator": "Page 6, Hawker",
+   "quote": "Hawker (Itinerant / Mobile food vendor)"
+  },
+  "KOB-hotel": {
+   "doc": "KOB",
+   "locator": "Page 7, Hotel",
+   "quote": "an establishment must have a minimum of six letting bedrooms",
+   "table_cell": true
+  },
+  "KOB-restaurant": {
+   "doc": "KOB",
+   "locator": "Page 7, Restaurants",
+   "quote": "Restaurant is a type of food service operation which prepares"
+  },
+  "KOB-canteen": {
+   "doc": "KOB",
+   "locator": "Page 7, Club/Canteen",
+   "quote": "Canteen or Cafeteria is a dining area in an institution"
+  },
+  "KOB-caterer": {
+   "doc": "KOB",
+   "locator": "Page 7, Caterer",
+   "quote": "consumption of a group at a venue of ceremony/celebration /ritual/institution."
+  },
+  "KOB-food_vending": {
+   "doc": "KOB",
+   "locator": "Pages 7-8, Food Vending Establishment, Dhaba, Home Based Canteens",
+   "quote": "Home Based Canteens/ Dabba Wallas"
+  },
+  "KOB-central_govt": {
+   "doc": "KOB",
+   "locator": "Page 8, Central Government Agencies",
+   "quote": "Food Business Activities at premises of Central Govt Agencies"
+  },
+  "KOB-airport": {
+   "doc": "KOB",
+   "locator": "Page 8, Airport/Seaport",
+   "quote": "Food Business Activities at premises of Airport/Seaport"
+  },
+  "KOB-railway": {
+   "doc": "KOB",
+   "locator": "Pages 8-9, Railway Stations",
+   "quote": "Caterers/Restaurants/Canteens/Hawkers/Petty Retailers at",
+   "table_cell": true
+  },
+  "KOB-head_office": {
+   "doc": "KOB",
+   "locator": "Page 9, Head Office/Registered Office",
+   "quote": "Food Business Operators having food business activities in two or more States/UTs have to declare one Head Office/Registered Office.",
+   "table_cell": true
+  },
+  "DREG-1": {
+   "doc": "DREG",
+   "locator": "Items 1-3",
+   "quote": "Proof of Address of Businesses activity (if address is other than as mentioned in Photo ID Card)"
+  },
+  "DLIC-3": {
+   "doc": "DLIC",
+   "locator": "Para 3",
+   "quote": "the documents shall be self attested by authorised signatory/proprietor before being uploaded on FoSCoS."
+  },
+  "DLIC-A1": {
+   "doc": "DLIC",
+   "locator": "Annexure-1, list A1 (non-manufacturing)",
+   "quote": "Proof of possession of premises. (Sale deed/ Rent agreement/ Electricity bill, etc.)"
+  },
+  "DLIC-A2": {
+   "doc": "DLIC",
+   "locator": "Annexure-1, list A2 (additional, by activity)",
+   "quote": "Analysis report (Chemical & Bacteriological) of water to be used as ingredient in food from a recognized/ public health laboratory"
+  },
+  "DLIC-B1": {
+   "doc": "DLIC",
+   "locator": "Annexure-1, list B1 (manufacturers)",
+   "quote": "Blueprint/layout plan of the processing unit showing the dimensions in metres/square metres and operation-wise area allocation"
+  },
+  "DLIC-B2": {
+   "doc": "DLIC",
+   "locator": "Annexure-1, list B2 (additional, by product)",
+   "quote": "Composition of the each product as per the prescribed format"
+  },
+  "DLIC-B3": {
+   "doc": "DLIC",
+   "locator": "Annexure-1, list B3 (manufacturer-exporters)",
+   "quote": "Import Export Code (IEC) document issued by DGFT"
+  },
+  "DLIC-C": {
+   "doc": "DLIC",
+   "locator": "Annexure-1, list C",
+   "quote": "In case of extraction of ground water, NOC from CGWA as per FSSAI order dated 2nd Jan 2018 and 11th January 2021."
+  },
+  "REG-2.1.1(1)": {
+   "doc": "REG",
+   "locator": "Reg. 2.1.1(1)",
+   "quote": "Registering Authority by submitting an application for registration in Form A under Schedule 2 of these Regulations"
+  },
+  "REG-2.1.1(2)": {
+   "doc": "REG",
+   "locator": "Reg. 2.1.1(2)",
+   "quote": "provide a self attested declaration of adherence to these requirements with the application"
+  },
+  "REG-2.1.1(3)": {
+   "doc": "REG",
+   "locator": "Reg. 2.1.1(3)",
+   "quote": "may either grant registration or reject it with reasons to be recorded in writing or issue notice for inspection, within 7 days of receipt of an application for registration."
+  },
+  "REG-2.1.1(4)": {
+   "doc": "REG",
+   "locator": "Reg. 2.1.1(4)",
+   "quote": "no decision is communicated within 30 days as provided in above sub regulation (4), the petty food manufacturer may start its business"
+  },
+  "REG-2.1.1(5)": {
+   "doc": "REG",
+   "locator": "Reg. 2.1.1(5)",
+   "quote": "shall be displayed at a prominent place at all times within the premises"
+  },
+  "REG-2.1.2(1)": {
+   "doc": "REG",
+   "locator": "Reg. 2.1.2(1)",
+   "quote": "no person shall commence any food business unless he possesses a valid license."
+  },
+  "REG-2.1.2(5)": {
+   "doc": "REG",
+   "locator": "Reg. 2.1.2(5)",
+   "quote": "hygienic requirements provided in the Schedule 4 contained under different Parts depending on nature of business are complied with at all times"
+  },
+  "REG-2.1.3": {
+   "doc": "REG",
+   "locator": "Reg. 2.1.3",
+   "quote": "An application for the grant of a license shall be made in Form B of Schedule 2"
+  },
+  "REG-2.1.4(1)": {
+   "doc": "REG",
+   "locator": "Reg. 2.1.4(1)",
+   "quote": "within a period of 60 days from the date of issue of an application ID number"
+  },
+  "REG-2.1.4(6)": {
+   "doc": "REG",
+   "locator": "Reg. 2.1.4(6)",
+   "quote": "a true copy of which shall be displayed at a prominent place at all times within the premises"
+  },
+  "REG-2.1.5(1)": {
+   "doc": "REG",
+   "locator": "Reg. 2.1.5(1)",
+   "quote": "A single license may be issued by the Licensing Authority for one or more articles of food and also for different establishments or premises in the same local area"
+  },
+  "REG-2.1.6": {
+   "doc": "REG",
+   "locator": "Reg. 2.1.6",
+   "quote": "shall not deny the applicant to commence such business if, from the date of making the completed application, a license is not issued within 60 days"
+  },
+  "REG-2.1.9": {
+   "doc": "REG",
+   "locator": "Reg. 2.1.9(1)",
+   "quote": "such information shall be conveyed before the changes occur."
+  },
+  "REG-2.1.13": {
+   "doc": "REG",
+   "locator": "Reg. 2.1.13(1)",
+   "quote": "on or before 31st May of each year, submit a return"
+  },
+  "REG-A3(4)": {
+   "doc": "REG",
+   "locator": "Schedule 2, Annexure 3, condition 4",
+   "quote": "Employ at least one technical person to supervise the production process."
+  },
+  "REG-S4P1(1)": {
+   "doc": "REG",
+   "locator": "Schedule 4, Part I, item 1",
+   "quote": "The premises shall be located in a sanitary place and free from filthy surroundings"
+  },
+  "REG-S4P1(5)": {
+   "doc": "REG",
+   "locator": "Schedule 4, Part I, item 5",
+   "quote": "water used in the manufacturing shall be potable and if required chemical and bacteriological examination of the water shall be done at regular intervals at any recognized laboratory."
+  },
+  "REG-S4P1(5b)": {
+   "doc": "REG",
+   "locator": "Schedule 4, Part I, item 5",
+   "quote": "Windows, doors and other openings shall be fitted with net or screen, as appropriate to make the premise insect free"
+  },
+  "REG-S4P2(1.3)": {
+   "doc": "REG",
+   "locator": "Schedule 4, Part II, para 1.3",
+   "quote": "The manufacturing premise should not have direct access to any residential area."
+  },
+  "REG-S4P2(2.5)": {
+   "doc": "REG",
+   "locator": "Schedule 4, Part II, para 2.5",
+   "quote": "Windows, doors & all other openings to outside environment shall be well screened"
+  },
+  "REG-S4P2(4.1.1)": {
+   "doc": "REG",
+   "locator": "Schedule 4, Part II, para 4.1.1",
+   "quote": "Only potable water, with appropriate facilities for its storage and distribution shall be used as an ingredient in processing and cooking."
+  },
+  "WEB-help": {
+   "doc": "WEB",
+   "locator": "Portal header",
+   "quote": "Call: 1800-11-2100 | helpdesk-foscos@fssai.gov.in"
+  },
+  "REG-S4P1A(1)": {
+   "doc": "REG",
+   "locator": "Schedule 4, Part I, section A (vendors and non-manufacturing units), item 1",
+   "quote": "Potential sources of contamination like rubbish, waste water, toilet facilities, open drains and stray animals shall be avoided."
+  },
+  "REG-S4P1A(8)": {
+   "doc": "REG",
+   "locator": "Schedule 4, Part I, section A, item 8",
+   "quote": "Water used for cleaning, washing and preparing food shall be potable in nature."
+  },
+  "REG-S4P1A(16)": {
+   "doc": "REG",
+   "locator": "Schedule 4, Part I, section A, item 16",
+   "quote": "All articles that are stored or intended for sale shall have proper cover to avoid contamination."
+  }
+ }
+}

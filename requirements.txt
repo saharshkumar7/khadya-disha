@@ -1,0 +1,7 @@
+fastapi>=0.115
+uvicorn>=0.30
+pydantic>=2
+pillow>=11
+PyPDF2>=3.0
+httpx>=0.27        # tests only
+# anthropic         # optional: model fallback for unclear sentences (KHADYA_LLM=1)
